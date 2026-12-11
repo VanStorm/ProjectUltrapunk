@@ -23,7 +23,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/VanStorm/ProjectUltrapunk/main/ProjectUltrapunk.webp",
       "readme": "https://ultrapunk.theultraplace.com/guide.html",
-      "download": "https://authored-files.wabbajack.org/Project Ultrapunk.wabbajack_f9c9b9db-67c8-4405-9e75-a15dc1cec3fb",
+      "download": "https://authored-files.wabbajack.org/Project Ultrapunk.wabbajack_760923f2-87c0-40f3-a91d-78100afad51c",
       "machineURL": "ProjectUltrapunk",
       "discordURL": "https://discord.gg/UltraPlace",
       "websiteURL": "https://ultrapunk.theultraplace.com/",
@@ -35,17 +35,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "rhJSpuj0MHg=",
-      "Size": 2122499,
-      "NumberOfArchives": 387,
-      "SizeOfArchives": 8669669047,
-      "NumberOfInstalledFiles": 5122,
-      "SizeOfInstalledFiles": 8772447275,
-      "TotalSize": 17442116322
+      "Hash": "jjDUw7fkerc=",
+      "Size": 2127173,
+      "NumberOfArchives": 393,
+      "SizeOfArchives": 8674281510,
+      "NumberOfInstalledFiles": 5148,
+      "SizeOfInstalledFiles": 8779373690,
+      "TotalSize": 17453655200
     },
-    "version": "2.1.0",
+    "version": "2.1.1",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-05T14:28:48.7635413Z",
+    "dateUpdated": "2026-12-11T00:49:29.7154837Z",
     "repositoryName": ""
   }
 ]
